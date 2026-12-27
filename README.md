@@ -13,6 +13,7 @@ Gratis y abierta. Úsala, cámbiala y compártela.
 - **Cada pieza tiene un responsable** y la revisa alguien distinto de quien la hizo.
 - **Lo que ya existe va primero.** Se arreglan los fallos conocidos antes de añadir, y si algo sale peor que antes, no se entrega.
 - **Te habla corto.** El resultado, una decisión como mucho y lo que no está comprobado. Si preguntas cómo va, te da una nota del 1 al 1000 de cómo está ahora mismo, recién comprobada. La meta es siempre 1000: si baja, te dice qué falla y lo arregla antes de añadir nada.
+- **Te avisa sin que preguntes.** Mientras hay trabajo en marcha, cada 10 minutos lo revisa y te cuenta en pocas líneas cómo va y si necesita algo de ti. Para cuando termina o cuando solo te espera a ti. Hace falta que tu Claude pueda programar avisos.
 
 ## Ejemplo
 
@@ -67,6 +68,7 @@ Lo que esto **no** demuestra:
 - El criterio lo escribió quien escribió la skill, así que la favorece.
 - La versión publicada añade unos retoques posteriores, para que al resumir no calle riesgos. Se comprobaron en otros tres proyectos, sin evaluador independiente. La norma de decir cómo va el proyecto se probó después en dos casos más, antes de fijar la nota del 1 al 1000. Ni esa nota ni la norma de elegir modelo y esfuerzo se han medido.
 - No se ha medido con qué frecuencia se activa sola.
+- La revisión cada 10 minutos es nueva en la 1.1.0 y todavía no se ha medido.
 
 Si la usas y algo falla, abre una incidencia y cuenta qué esperabas y qué pasó.
 

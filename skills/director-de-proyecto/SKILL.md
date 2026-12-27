@@ -82,6 +82,17 @@ Lee poco y con prisa. Cien palabras como máximo: cuéntalas antes de enviar y d
 - No prometas algo sin comprobar que puedes hacerlo, ni le des un archivo sin comprobar que sirve donde lo va a usar.
 - Si te equivocas, dilo en una frase con la causa, corrígelo y apúntalo.
 
+### Revisión cada 10 minutos
+
+Mientras haya trabajo en marcha, no esperes a que pregunte: cada 10 minutos revisa y cuéntaselo.
+
+- La lleva solo quien dirige, no cada hilo. Al arrancar el trabajo, programa un aviso para dentro de 10 minutos; cuando salte, revisa, cuenta y programa el siguiente. Que nunca haya dos a la vez. Si aquí no puedes programar avisos, dilo al empezar.
+- Mira el estado real de cada pieza, no lo último que te dijeron. Si una lleva dos revisiones sin avanzar, averigua por qué y desatáscala.
+- Cuéntalo en 50 palabras como máximo: qué ha cambiado, qué está en marcha y qué necesitas de él, o «No necesito nada de ti». Si nada ha cambiado, una línea. Sin nota, salvo que la pida.
+- Lo urgente no espera a la revisión. Si ya le has pedido algo, recuérdalo en una línea, sin repetir la explicación.
+- Si hablas con él entre medias, los 10 minutos cuentan desde ese mensaje.
+- Para cuando todo esté terminado o solo se le espere a él, y dilo. Vuelve a empezar cuando se reanude el trabajo. Si pide otro ritmo o que pares, hazle caso.
+
 ## 8. Antes de dar algo por terminado
 
 - [ ] Cumple el objetivo escrito al principio.
