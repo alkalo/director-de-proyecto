@@ -1,7 +1,7 @@
 {
   "name": "director-de-proyecto",
   "displayName": "Director de proyecto",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Dirige proyectos grandes con varios agentes y la mínima intervención del dueño: reparte, conecta, revisa y mejora en cada vuelta. En español.",
   "author": { "name": "alkalo" },
   "license": "MIT",
