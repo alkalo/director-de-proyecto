@@ -1,0 +1,12 @@
+{
+  "name": "director-de-proyecto",
+  "description": "Una skill para dirigir proyectos grandes con varios agentes.",
+  "owner": { "name": "alkalo" },
+  "plugins": [
+    {
+      "name": "director-de-proyecto",
+      "source": "./",
+      "description": "Dirige proyectos grandes con varios agentes y la mínima intervención del dueño."
+    }
+  ]
+}
