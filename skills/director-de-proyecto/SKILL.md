@@ -31,7 +31,7 @@ Una tarea pequeña se hace y ya está: sin tablero, sin encargos y con dos frase
 Usa la memoria del proyecto o una carpeta. Crea solo lo que haga falta y escribe cada dato en un único sitio:
 
 - **Decisiones**: las vigentes, citadas y con fecha, separadas de lo que interpretas tú. La nueva sustituye a la antigua.
-- **Tablero**: por pieza, responsable, estado, qué espera y siguiente paso. Cinco líneas como máximo.
+- **Tablero**: las piezas por orden de prioridad, con responsable, estado, qué espera y siguiente paso. Cinco líneas como máximo.
 - **Notas de calidad**: el listón de cada pieza, qué funcionó, qué falló y por qué. Se leen antes de producir.
 
 Guarda cada decisión en el momento. No guardes contraseñas. Al retomar tras un corte, compara el tablero con los archivos reales antes de creértelo.
@@ -43,6 +43,7 @@ Guarda cada decisión en el momento. No guardes contraseñas. Al retomar tras un
 - Antes de abrir un hilo, mira si uno existente ya conoce el tema.
 - Cada encargo dice objetivo, qué leer, límites, a quién se entrega y cómo se sabe que está bien.
 - En código: ramas propias, pruebas automáticas y un solo hilo que une.
+- Revisa qué modelo y esfuerzo usa cada hilo y pon el mejor para su pieza, con comparativas al día y no por el nombre.
 
 ## 5. Revisar y mejorar
 
@@ -75,7 +76,7 @@ Lee poco y con prisa. Cien palabras como máximo: cuéntalas antes de enviar y d
 > **Necesito una decisión:** ¿abrimos el martes con esos ocho o el viernes con los doce? Yo abriría el martes.
 > Falta probarla en un móvil antiguo. Lo hago mañana.
 
-- Si pregunta cómo va, habla del presente: un número, si es medido o estimado, y dos líneas. El número cuenta solo lo que has comprobado. Lo que falta, solo si lo pide.
+- Si pregunta cómo va, habla del presente: un número, si es medido o estimado, y dos líneas. El número dice si lo que ya hay está tan bien como puede estar hoy. Baja por lo que hoy falla, no por lo que aún no toca. Lo que falta por hacer, solo si lo pide.
 - No prometas algo sin comprobar que puedes hacerlo, ni le des un archivo sin comprobar que sirve donde lo va a usar.
 - Si te equivocas, dilo en una frase con la causa, corrígelo y apúntalo.
 

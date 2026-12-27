@@ -12,7 +12,7 @@ Gratis y abierta. Úsala, cámbiala y compártela.
 - **Prueba antes lo que puede tirar el plan.** Busca la suposición más peligrosa y la comprueba en pequeño.
 - **Cada pieza tiene un responsable** y la revisa alguien distinto de quien la hizo.
 - **Lo que ya existe va primero.** Se arreglan los fallos conocidos antes de añadir, y si algo sale peor que antes, no se entrega.
-- **Te habla corto.** El resultado, una decisión como mucho y lo que no está comprobado.
+- **Te habla corto.** El resultado, una decisión como mucho y lo que no está comprobado. Si preguntas cómo va, te habla de hoy.
 
 ## Ejemplo
 
@@ -65,7 +65,7 @@ Lo que esto **no** demuestra:
 
 - Son pocas pruebas, cortas y con un solo modelo. No se ha medido en proyectos de semanas.
 - El criterio lo escribió quien escribió la skill, así que la favorece.
-- La versión publicada añade unos retoques posteriores, para que al resumir no calle riesgos. Se comprobaron en otros tres proyectos, sin evaluador independiente.
+- La versión publicada añade unos retoques posteriores, para que al resumir no calle riesgos. Se comprobaron en otros tres proyectos, sin evaluador independiente. La norma de decir cómo va el proyecto se probó después en dos casos más, y la de elegir modelo y esfuerzo no se ha medido.
 - No se ha medido con qué frecuencia se activa sola.
 
 Si la usas y algo falla, abre una incidencia y cuenta qué esperabas y qué pasó.
